@@ -1,0 +1,3 @@
+This app will consist of a single screen. The controls, links, and description of the algorithm will be displayed on the left, the sorting visualizer will be displayed on the right. Controls will include play, pause, speed change, and # of elements to sort adjuster. The sorting visualizer will have a bar graph that will animate according to the controls set. 
+
+![wireframe](https://github.com/kevinyieh/sorting_algo_visualizer/blob/main/wireframe.PNG)
