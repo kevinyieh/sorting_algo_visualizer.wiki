@@ -1,0 +1,2 @@
+## What is this?
+As the name of the repository suggests, this application is meant to be used to visualize various sorting algorithms. I've always been curious about different sorting algorithms and I thought building an app that visualizes how sorting algorithms work would help solidify my knowledge while helping others understand as well. The sorting algorithms that this app will display are: bubble sort, quick sort, merge sort, (selection sort, insertion sort, cocktail shaker sort, bogo sort).
